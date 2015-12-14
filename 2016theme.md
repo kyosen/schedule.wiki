@@ -12,7 +12,10 @@
     * Electron
   * Elixir
 * クラウドサービス
-  * IaaS (AWS, Digital Ocean, ...)
+  * AWS
+  * GoogleCloudPlatform
+  * Microsoft Azure
+  * IaaS (AWS EC2, Digital Ocean, ...)
   * PaaS (Heroku, OpenShift, ...)
   * mBaaS (Parse, ...)
 * DevOps
@@ -20,6 +23,8 @@
   * ChatOps
 * インフラ
   * Docker
+  * Mesos
+  * Kubernetes
   * Ansible
 
 
