@@ -7,7 +7,7 @@
   * JavaScript
     * ECMAScript 6
     * AngularJS
-    * React
+    * 入門 React ―コンポーネントベースのWebフロントエンド開発 ([Amazon](http://www.amazon.co.jp/dp/4873117194/))
   * Node.js
     * Electron
   * Elixir
@@ -26,6 +26,8 @@
   * Apache Mesos
   * Kubernetes
   * Ansible
+* セキュリティ
+  * 体系的に学ぶ 安全なWebアプリケーションの作り方　脆弱性が生まれる原理と対策の実践 ([Amazon](http://www.amazon.co.jp/dp/4797361190/))
 * 機械学習
   * TensorFlow
   * ITエンジニアのための機械学習理論入門 ([Amazon](http://www.amazon.co.jp/dp/4774176982/))
