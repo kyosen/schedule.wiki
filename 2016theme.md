@@ -15,7 +15,7 @@
   * AWS
   * GoogleCloudPlatform
   * Microsoft Azure
-  * IaaS (AWS EC2, Digital Ocean, ...)
+  * IaaS (Amazon EC2, Digital Ocean, ...)
   * PaaS (Heroku, OpenShift, ...)
   * mBaaS (Parse, ...)
 * DevOps
