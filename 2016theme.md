@@ -23,7 +23,7 @@
   * ChatOps
 * インフラ
   * Docker
-  * Mesos
+  * Apache Mesos
   * Kubernetes
   * Ansible
 
