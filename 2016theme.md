@@ -3,6 +3,7 @@
 * プログラミングパラダイム
   * DDD, MDD
   * リアクティブプログラミング
+  * エクストリームプログラミング ([Amazon](http://www.amazon.co.jp/dp/4274217620/))
 * プログラミング言語
   * JavaScript
     * ECMAScript 6
