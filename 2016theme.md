@@ -5,7 +5,7 @@
   * MDD
   * リアクティブプログラミング
   * エクストリームプログラミング ([Amazon](http://www.amazon.co.jp/dp/4274217620/))
-  * APIデザインケーススタディ ~Rubyの実例から学ぶ。問題に即したデザインと普遍の考え方 ([Amazon](http://www.amazon.co.jp/dp/4774178020/)
+  * APIデザインケーススタディ ~Rubyの実例から学ぶ。問題に即したデザインと普遍の考え方 ([Amazon](http://www.amazon.co.jp/dp/4774178020/))
 * プログラミング言語
   * JavaScript
     * ECMAScript 6
