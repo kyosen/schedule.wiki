@@ -1,9 +1,11 @@
 ## 2016年度の勉強会のテーマ候補
 
 * プログラミングパラダイム
-  * DDD, MDD
+  * DDD
+  * MDD
   * リアクティブプログラミング
   * エクストリームプログラミング ([Amazon](http://www.amazon.co.jp/dp/4274217620/))
+  * APIデザインケーススタディ ~Rubyの実例から学ぶ。問題に即したデザインと普遍の考え方 ([Amazon](http://www.amazon.co.jp/dp/4774178020/)
 * プログラミング言語
   * JavaScript
     * ECMAScript 6
@@ -13,7 +15,8 @@
     * Electron
   * Elixir
 * クラウドサービス
-  * AWS
+  * Amazon Web Services実践入門 ([Amazon](http://www.amazon.co.jp/dp/4774176737/))
+  * Amazon Web Services パターン別構築・運用ガイド ([Amazon](http://www.amazon.co.jp/dp/4797382570/))
   * GoogleCloudPlatform
   * Microsoft Azure
   * IaaS (Amazon EC2, Digital Ocean, ...)
@@ -24,16 +27,18 @@
   * ChatOps
 * インフラ
   * Docker実践入門――Linuxコンテナ技術の基礎から応用まで ([Amazon](http://www.amazon.co.jp/dp/4774176540/))
-  * Apache Mesos
-  * Kubernetes
   * Ansible
+  * Kubernetes
+  * Apache Mesos
 * セキュリティ
   * 体系的に学ぶ 安全なWebアプリケーションの作り方　脆弱性が生まれる原理と対策の実践 ([Amazon](http://www.amazon.co.jp/dp/4797361190/))
   * 徳丸浩のWebセキュリティ教室 ([Amazon](http://www.amazon.co.jp/dp/4822279987/))
   * サイバーセキュリティプログラミング ―Pythonで学ぶハッカーの思考 ([Amazon](http://www.amazon.co.jp/dp/4873117313/))
 * 機械学習
-  * TensorFlow
   * ITエンジニアのための機械学習理論入門 ([Amazon](http://www.amazon.co.jp/dp/4774176982/))
+  * 初めてのSpark ([Amazon](http://www.amazon.co.jp/dp/4873117348/))
+  * Apache Spark入門 動かして学ぶ最新並列分散処理フレームワーク ([Amazon](http://www.amazon.co.jp/dp/4798142662/))
+  * TensorFlow
 
 
 ## 2015年度以前の勉強会のテーマ候補
