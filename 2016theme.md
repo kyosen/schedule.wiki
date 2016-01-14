@@ -10,9 +10,13 @@
   * JavaScript
     * ECMAScript 6
     * AngularJS
-    * 入門 React ―コンポーネントベースのWebフロントエンド開発 ([Amazon](http://www.amazon.co.jp/dp/4873117194/))
+    * 入門 React ―コンポーネントベースのWebフロントエンド開発 ([Amazon](http://www.amazon.co.jp/dp/4873117194/), [O'reilly](https://www.oreilly.co.jp/books/9784873117195/))
   * Node.js
     * Electron
+  * Python
+    * [『入門Python 3』『実践Python 3』が出版されました](http://www.python.jp/news/f27212206c60eff3b09cd2a8ca5512a0c0d462f0.html)
+      * 入門 Python 3 ([Amazon](http://www.amazon.co.jp/dp/4873117380), [O'reilly](https://www.oreilly.co.jp/books/9784873117386/))
+      * 実践 Python 3 ([Amazon](http://www.amazon.co.jp/dp/4873117399/), [O'reilly](https://www.oreilly.co.jp/books/9784873117393/))
   * Elixir
 * クラウドサービス
   * Amazon Web Services実践入門 ([Amazon](http://www.amazon.co.jp/dp/4774176737/))
