@@ -27,6 +27,8 @@
   * PaaS (Heroku, OpenShift, ...)
   * mBaaS (Parse, ...)
 * DevOps
+  * マイクロサービスアーキテクチャ ([Amazon](http://www.amazon.co.jp/dp/4873117607), [O'reilly](http://www.oreilly.co.jp/books/9784873117607/))
+    * Microservices Casual Talks 『マイクロサービスアーキテクチャ』出版記念イベント http://connpass.com/event/26178/
   * 継続的デリバリー 信頼できるソフトウェアリリースのためのビルド・テスト・デプロイメントの自動化 ([Amazon](http://www.amazon.co.jp/dp/4048707876/))
   * ChatOps
 * インフラ
