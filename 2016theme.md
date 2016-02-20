@@ -48,6 +48,7 @@
   * Google TensorFlow
   * Twitter Storm
   * YARN
+  * RDB技術者のためのNoSQLガイド ([Amazon](http://www.amazon.co.jp/dp/479804573X/))
 
 ## 2015年度以前の勉強会のテーマ候補
 
