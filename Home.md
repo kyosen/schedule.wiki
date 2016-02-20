@@ -11,10 +11,10 @@
 * 2013年度の勉強会
   * 「入門 機械学習」 ([Wiki](https://github.com/kyosen/machine-learning/wiki))
 * 2012年度の勉強会
-  * 「すごいHaskellたのしく学ぼう!」 ([Wiki](https://github.com/kyosen/learn-you-a-haskell/wiki))
-  * 「プログラミングHaskell」
-* これより以前
-  * https://kyosen.backlog.jp/
+  * 「すごいHaskellたのしく学ぼう!」 ([Backlog](https://kyosen.backlog.jp/wiki/KYOSEN/Home), [Wiki](https://github.com/kyosen/learn-you-a-haskell/wiki))
+  * 「プログラミングHaskell」 ([Backlog](https://kyosen.backlog.jp/wiki/KYOSEN/Home))
+* 2011年度の勉強会
+  * 選挙システム作成 ([Backlog](https://kyosen.backlog.jp/wiki/KYOSEN/Home))
 
 ## 次の勉強会テーマ候補
 
