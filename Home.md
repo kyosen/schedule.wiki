@@ -15,6 +15,7 @@
   * 「プログラミングHaskell」 ([Backlog](https://kyosen.backlog.jp/wiki/KYOSEN/Home))
 * 2011年度の勉強会
   * 選挙システム作成 ([Backlog](https://kyosen.backlog.jp/wiki/KYOSEN/Home))
+  * 「Scalaスケーラブルプログラミング」
 
 ## 次の勉強会テーマ候補
 
