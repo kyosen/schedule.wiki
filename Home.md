@@ -1,15 +1,22 @@
 ## 勉強会テーマ
 
-* [[2016年の勉強会|2016]]
+* [[2016年度の勉強会|2016]]
   * 「マイクロサービスアーキテクチャ」 ([Wiki](https://github.com/kyosen/microservices-architecture/wiki))
   * 「Amazon Web Services実践入門」 ([Wiki](https://github.com/kyosen/amazon-web-services-guide/wiki))
-* [[2015年の勉強会|2015]]
+* [[2015年度の勉強会|2015]]
   * 「プログラミングコンテスト攻略のためのアルゴリズムとデータ構造」 ([Wiki](https://github.com/kyosen/algorithms-and-data-structures/wiki))
   * 「JavaScript Ninjaの極意 ライブラリ開発のための知識とコーディング」 ([Wiki](https://github.com/kyosen/javascript-ninja/wiki))
+* 2014年度の勉強会
+  * 「Backbone.jsアプリケーション開発ガイド」 ([Wiki](https://github.com/kyosen/developing-backbone.js/wiki))
+* 2013年度の勉強会
+  * 「入門 機械学習」 ([Wiki](https://github.com/kyosen/machine-learning/wiki))
+* 2012年度の勉強会
+  * 「すごいHaskellたのしく学ぼう!」 ([Wiki](https://github.com/kyosen/learn-you-a-haskell/wiki))
+  * 「プログラミングHaskell」
 
 ## 次の勉強会テーマ候補
 
-* [[2016年の勉強会テーマ候補|2016theme]]
+* [[2016年度の勉強会テーマ候補|2016theme]]
 
 ## その他
 
