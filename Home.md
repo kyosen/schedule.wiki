@@ -1,4 +1,4 @@
-## 年度ごとのスケジュール
+## 勉強会テーマ
 
 * [[2016年の勉強会|2016]]
   * 「マイクロサービスアーキテクチャ」 ([Wiki](https://github.com/kyosen/microservices-architecture/wiki))
@@ -7,7 +7,7 @@
   * 「プログラミングコンテスト攻略のためのアルゴリズムとデータ構造」 ([Wiki](https://github.com/kyosen/algorithms-and-data-structures/wiki))
   * 「JavaScript Ninjaの極意 ライブラリ開発のための知識とコーディング」 ([Wiki](https://github.com/kyosen/javascript-ninja/wiki))
 
-## 勉強会テーマ
+## 次の勉強会テーマ候補
 
 * [[2016年の勉強会テーマ候補|2016theme]]
 
