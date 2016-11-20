@@ -19,6 +19,8 @@
 * 継続的デリバリー
   * Release It (https://www.amazon.co.jp/dp/4274067491)
 
+-> 「ゼロから作るDeep Learning 」に決定。
+
 ### 候補
 
 
