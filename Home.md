@@ -1,21 +1,22 @@
 ## 勉強会テーマ
 
 * [[2016年度の勉強会|2016]]
-  * 「マイクロサービスアーキテクチャ」 ([Wiki](https://github.com/kyosen/microservices-architecture/wiki))
-  * 「Amazon Web Services実践入門」 ([Wiki](https://github.com/kyosen/amazon-web-services-guide/wiki))
+  * 『マイクロサービスアーキテクチャ』 ([Wiki](https://github.com/kyosen/microservices-architecture/wiki))
+  * 『Amazon Web Services実践入門』 ([Wiki](https://github.com/kyosen/amazon-web-services-guide/wiki))
+  * 『ゼロから作る Deep Learning』 ([Wiki](https://github.com/kyosen/deep-learning-from-scratch/wiki))
 * [[2015年度の勉強会|2015]]
-  * 「プログラミングコンテスト攻略のためのアルゴリズムとデータ構造」 ([Wiki](https://github.com/kyosen/algorithms-and-data-structures/wiki))
-  * 「JavaScript Ninjaの極意 ライブラリ開発のための知識とコーディング」 ([Wiki](https://github.com/kyosen/javascript-ninja/wiki))
+  * 『プログラミングコンテスト攻略のためのアルゴリズムとデータ構造』 ([Wiki](https://github.com/kyosen/algorithms-and-data-structures/wiki))
+  * 『JavaScript Ninjaの極意 ライブラリ開発のための知識とコーディング』 ([Wiki](https://github.com/kyosen/javascript-ninja/wiki))
 * 2014年度の勉強会
-  * 「Backbone.jsアプリケーション開発ガイド」 ([Wiki](https://github.com/kyosen/developing-backbone.js/wiki))
+  * 『Backbone.jsアプリケーション開発ガイド』 ([Wiki](https://github.com/kyosen/developing-backbone.js/wiki))
 * 2013年度の勉強会
-  * 「入門 機械学習」 ([Wiki](https://github.com/kyosen/machine-learning/wiki))
+  * 『入門 機械学習』 ([Wiki](https://github.com/kyosen/machine-learning/wiki))
 * 2012年度の勉強会
-  * 「すごいHaskellたのしく学ぼう!」 ([Backlog](https://kyosen.backlog.jp/wiki/KYOSEN/Home), [Wiki](https://github.com/kyosen/learn-you-a-haskell/wiki))
-  * 「プログラミングHaskell」 ([Backlog](https://kyosen.backlog.jp/wiki/KYOSEN/Home))
+  * 『すごいHaskellたのしく学ぼう!』 ([Backlog](https://kyosen.backlog.jp/wiki/KYOSEN/Home), [Wiki](https://github.com/kyosen/learn-you-a-haskell/wiki))
+  * 『プログラミングHaskell』 ([Backlog](https://kyosen.backlog.jp/wiki/KYOSEN/Home))
 * 2011年度の勉強会
   * 選挙システム作成 ([Backlog](https://kyosen.backlog.jp/wiki/KYOSEN/Home))
-  * 「Scalaスケーラブルプログラミング」
+  * 『Scalaスケーラブルプログラミング』
 
 ## 次の勉強会テーマ候補
 
