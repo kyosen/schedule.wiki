@@ -13,7 +13,9 @@
 * ディープラーニング
   * ゼロから作るDeep Learning (https://www.oreilly.co.jp/books/9784873117584/)
 
-* BitCoin Blockchain
+* Bitcoin Blockchain
+  * Mastering Bitcoin (https://www.bitcoinbook.info/translations/ja/book.pdf)
+
 * 
 
 ### 候補
