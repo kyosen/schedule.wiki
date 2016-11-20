@@ -9,7 +9,15 @@
 
 → マイクロサービスアーキテクチャとAWSに決定
 
+### 新候補 2016/11/20
+* ディープラーニング
+  * ゼロから作るDeep Learning (https://www.oreilly.co.jp/books/9784873117584/)
+
+* BitCoin Blockchain
+* 
+
 ### 候補
+
 
 * プログラミングパラダイム
   * DDD
