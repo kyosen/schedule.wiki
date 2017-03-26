@@ -20,6 +20,7 @@
 
 ## 次の勉強会テーマ候補
 
+* [[2017年度の勉強会テーマ候補|2017theme]]
 * [[2016年度の勉強会テーマ候補|2016theme]]
 * [2015年度の勉強会テーマ候補](https://github.com/kyosen/developing-backbone.js/wiki/2015theme)
 * [2014年度の勉強会テーマ候補](https://github.com/kyosen/machine-learning/wiki/2014theme)
