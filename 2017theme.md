@@ -3,3 +3,7 @@
 ### 候補
 
 * 機械学習/ディープラーニング
+  * フレームワークを使ってみる
+    * chainer http://chainer.org/
+    * TensorFlow https://www.tensorflow.org/
+
