@@ -4,6 +4,8 @@
 
 * 機械学習/ディープラーニング
   * フレームワークを使ってみる
-    * chainer http://chainer.org/
+    * Chainer http://chainer.org/
     * TensorFlow https://www.tensorflow.org/
+    * Caffe http://caffe.berkeleyvision.org/
+  * Chainer, TensorFlow のほうが後発
 
